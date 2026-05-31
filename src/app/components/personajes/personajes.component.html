@@ -1,0 +1,22 @@
+<div *ngIf="personaje.id">
+    <div class="mt-5 container">
+        <div class="row">
+            <div class="col-lg-4">
+                <img src="{{personaje.image}}" alt="{{ personaje.name }}">
+            </div>
+            <div class="col-lg-6">
+                <h2>{{ personaje.name }}</h2>
+                <p><strong>Género:</strong> {{ personaje.gender }}</p>
+                <p><strong>Origen:</strong> {{ personaje.origin.name }}</p>
+                <p><strong>Especie:</strong> {{ personaje.species }}</p>
+                <p><strong>Creación:</strong> {{ personaje.created }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="btn-block">
+        <button class="btn" routerLink="/">Regresar</button>
+    </div>
+</div>
+
+
+
